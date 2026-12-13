@@ -1,6 +1,6 @@
 ## ATLDUI
 
-![Logo](./images/logo.png)
+![Logo](../images/logo.png)
 <!--
 
 **Here are some ideas to get you started:**
